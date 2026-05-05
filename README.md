@@ -1,4 +1,4 @@
-<h1 align="left">Hi 👋, I'm <span style="color:#FFA500;">Krish Chaudhari</span> — Web Development | Cloud | DevOps</h1>
+<h1 align="left">Hi 👋, I'm <span style="color:#FFA500;">Krish Chaudhari</span> — Full Stack Developer | Backend Developer | DevOps</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF10F0&center=true&vCenter=true&width=600&lines=Web+Development;Cloud+%7C+AWS+%7C+Linux;Java+%7C+JavaScript+%7C+React;DevOps+%7C+Projects🚀" alt="Typing SVG" />
@@ -6,8 +6,8 @@
 
 
 <p align="center">
-  🚀 Passionate Web Developer | Cloud (AWS, Linux, DevOps) | AI (Oracle OCI AI Services)<br>
-    Interested in building scalable web applications, cloud solutions, and AI-powered projects.<br>
+  🚀 Passionate Web Developer | Backend | API Design | Cloud (AWS, Linux, DevOps) | AI (Oracle OCI AI Services)<br>
+    Interested in building scalable web applications, api desigining, cloud solutions, and AI-powered projects.<br>
     Welcome to my GitHub profile!
 
 </p>
