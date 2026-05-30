@@ -1,74 +1,94 @@
-<h1 align="left">Hi 👋, I'm <span style="color:#FFA500;">Krish Chaudhari</span> — Full Stack Developer | Backend Developer | DevOps</h1>
+<h1 align="left">Krish Chaudhari</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF10F0&center=true&vCenter=true&width=600&lines=Web+Development;Cloud+%7C+AWS+%7C+Linux;Java+%7C+JavaScript+%7C+React;DevOps+%7C+Projects🚀" alt="Typing SVG" />
+<p align="left">
+  Full Stack Developer · Backend · Cloud · DevOps<br>
+  Computer Engineering Graduate 2026 · Pune, Maharashtra<br>
+  Open to Software Developer, Full Stack, and Backend Developer roles
 </p>
 
+---
 
-<p align="center">
-  🚀 Passionate Web Developer | Backend | API Design | Cloud (AWS, Linux, DevOps) | AI (Oracle OCI AI Services)<br>
-    Interested in building scalable web applications, api desigining, cloud solutions, and AI-powered projects.<br>
-    Welcome to my GitHub profile!
+## About
 
+I build full-stack web applications from frontend to production deployment.
+
+My work covers React.js on the frontend, Node.js and Express on the backend,
+relational databases with PostgreSQL and MySQL, containerization with Docker,
+and cloud deployment on AWS. I've shipped three complete applications this year
+and worked through CI/CD pipelines, AWS ECS deployments, and multi-container
+Docker architectures.
+
+---
+
+## Projects
+
+### ResumeSmart AI Agent
+Full-stack AI-powered career analysis tool. Users upload their resume and
+interact with an LLM pipeline to get role recommendations, skill gap analysis,
+and career path guidance.
+
+**Stack:** React.js · Node.js · PostgreSQL · Docker · AWS EC2 · LLM Integration  
+[View Repository](https://github.com/krishfr/resumesmart-ai-agent)
+
+---
+
+### PulseHR — Employee Leave Management System
+Role-based HR system with separate admin and employee workflows, JWT
+authentication, leave balance tracking, and an approval pipeline.
+
+**Stack:** React.js · Node.js · Express.js · PostgreSQL · JWT · Docker  
+[View Repository](https://github.com/krishfr/pulseHR)
+
+---
+
+### FinTrack — Finance Tracker
+Personal finance tracking application with real-time income and expense
+dashboard, category-based transaction management, and advanced filtering.
+
+**Stack:** React.js · Node.js · MySQL · Docker · REST APIs  
+[View Repository](https://github.com/krishfr/finance-tracker)
+
+---
+
+### DevOps & Cloud Projects
+- CI/CD pipeline using Jenkins and Docker
+- AWS ECS Fargate containerized application deployment
+- S3 static website hosting
+- Multi-container Docker Compose architectures
+
+---
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgresql,mysql,mongodb,docker,aws,git,linux,javascript,python,java" />
 </p>
 
-<h2 align="left">🌟 Projects</h2>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="75" height="75"/><br><b>ReactJS</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="">
-          <img src="https://www.svgrepo.com/show/353925/javascript.svg" width="75" height="75"/><br><b>JavaScipt</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="">
-          <img src="https://tse4.mm.bing.net/th/id/OIP.fz42GLUfQLwG2TgzxXhe9wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" width="75" height="75"/><br><b>Linux</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="">
-          <img src="https://www.svgrepo.com/show/184143/java.svg" width="75" height="75"/><br><b>Java</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="">
-          <img src="https://www.svgrepo.com/show/353478/bash-icon.svg" width="75" height="75"/><br><b>Bash</b>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+---
 
-<h2 align="left">🎓 Education</h2>
-<p>
-  🎓 Bachelor of Engineering in Computer Engineering<br>
-  🏫 Savitribai Phule Pune University (2023 – 2026)
-</p>
+## Education
 
-<h2 align="left">📜 Certifications</h2>
-<p>
-  ✅ Programming In Java - NPTEL<br>
-  ✅ Cloud Computing – Microsoft<br>
-  ✅ Enterprise Grade Artificial Intelligence- IBM
-</p>
+Bachelor of Engineering — Computer Engineering  
+Savitribai Phule Pune University · 2023 – 2026
 
-<h2 align="left">🧰 Tech Stack</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,java,javascript,react,html,css" />
-</p>
+---
 
-<h2 align="left">📫 Connect with Me</h2>
-<div align="center">
+## Certifications
+
+- Programming in Java — NPTEL
+- Cloud Computing — Microsoft
+- Enterprise Grade Artificial Intelligence — IBM
+
+---
+
+## Connect
+
+<p align="left">
   <a href="https://www.linkedin.com/in/krishchaudhari/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
   </a>
+  &nbsp;
   <a href="https://github.com/krishfr/" target="_blank">
-    <img src="https://th.bing.com/th/id/OIP.CFuLkytnVAFEdRjrKlwl_QHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" width="40"/>
+    <img src="https://skillicons.dev/icons?i=github" width="40"/>
   </a>
-</div>
+</p>
