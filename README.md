@@ -93,6 +93,6 @@ Savitribai Phule Pune University · 2023 – 2026
   </a>
   &nbsp;
    <a href="https://krishportfolio0.netlify.app/" target="_blank">
-    <img src="https://imgs.search.brave.com/vOnd4RUnz4ehciTfjF0GUzmr1hUPip6gVjaHKCneZXo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/aWNvbnNjb3V0LmNv/bS9pY29uL3ByZW1p/dW0vcG5nLTI1Ni10/aHVtYi9wb3J0Zm9s/aW8taWNvbi1zdmct/ZG93bmxvYWQtcG5n/LTE1MDUzOTcucG5n/P2Y9d2VicCZ3PTEy/OA" width="40"/>
+    <img src="https://imgs.search.brave.com/PlQ5go-IM3IxJbXEkq_f090AJAZIZphzPepdZ08xEjA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMzMv/MTYxLzIxNC9zbWFs/bC9wb3J0Zm9saW8t/bWFuYWdlbWVudC1p/Y29uLXZlY3Rvci5q/cGc" width="40"/>
   </a>
 </p>
